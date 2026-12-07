@@ -1,2 +1,17 @@
 @import "tailwindcss";
+@import "./assets/fonts/fonts.css";
 
+@theme {
+  --color-bg: #ffffff;
+  --color-fg: #1c1c1c;
+  --color-inactive: rgba(28, 28, 28, 0.4);
+  --font-sans: "Roboto", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+  }
+}
